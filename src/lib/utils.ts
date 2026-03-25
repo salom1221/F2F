@@ -26,7 +26,6 @@ export function getStatusTone(status: string) {
     delivered: "bg-emerald-100 text-emerald-800",
     verified: "bg-emerald-100 text-emerald-800",
     pending_review: "bg-amber-100 text-amber-800",
-    pending: "bg-amber-100 text-amber-800",
     needs_review: "bg-rose-100 text-rose-800",
   };
 

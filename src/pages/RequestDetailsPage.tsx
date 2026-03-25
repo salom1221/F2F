@@ -28,6 +28,9 @@ export function RequestDetailsPage() {
   }
 
   async function handleConfirm() {
+    if (!request) {
+      return;
+    }
     if (modalAction === "accept") {
       await acceptRequest(request.id);
     }

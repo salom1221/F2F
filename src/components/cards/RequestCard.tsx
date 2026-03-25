@@ -11,22 +11,22 @@ interface RequestCardProps {
 
 export function RequestCard({ request }: RequestCardProps) {
   return (
-    <article className="rounded-[28px] border border-white/70 bg-white/85 p-5 shadow-soft">
+    <article className="rounded-[28px] border border-emerald-100 bg-white/90 p-5 shadow-soft transition duration-200 hover:-translate-y-0.5 hover:border-emerald-200">
       <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
         <div>
           <div className="flex items-center gap-3">
             <h3 className="text-lg font-bold text-brand-ink">{request.medicineName}</h3>
             <StatusBadge status={request.status} />
           </div>
-          <p className="mt-2 text-sm text-slate-500">
+          <p className="mt-2 text-sm text-brand-muted">
             {request.quantity} {request.unit} • {formatCurrency(request.price)} • {request.distanceKm} km
           </p>
-          <p className="mt-3 text-sm text-slate-600">
+          <p className="mt-3 text-sm text-brand-muted">
             <span className="font-medium text-brand-ink">{request.originPharmacy}</span>
             <ArrowRight className="mx-2 inline h-4 w-4" />
             <span className="font-medium text-brand-ink">{request.destinationPharmacy}</span>
           </p>
-          <p className="mt-2 text-sm text-slate-500">{formatDateTime(request.requestedAt)}</p>
+          <p className="mt-2 text-sm text-brand-muted">{formatDateTime(request.requestedAt)}</p>
         </div>
         <div className="flex flex-col gap-3">
           <Link to={`/requests/${request.id}`}>

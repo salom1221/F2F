@@ -12,14 +12,14 @@ const navItems = [
 
 export function Sidebar() {
   return (
-    <aside className="w-full rounded-[28px] border border-white/70 bg-white/80 p-4 shadow-soft lg:w-72">
-      <div className="mb-6 rounded-3xl bg-brand-ink p-5 text-white">
-        <div className="flex items-center gap-2 text-sm uppercase tracking-[0.25em] text-brand-mint">
+    <aside className="w-full rounded-[28px] border border-emerald-100 bg-white/90 p-4 shadow-soft lg:w-72">
+      <div className="mb-6 rounded-3xl bg-brand-forest p-5 text-white">
+        <div className="flex items-center gap-2 text-sm uppercase tracking-[0.25em] text-brand-leaf">
           <Home className="h-4 w-4" />
           Active network
         </div>
         <h2 className="mt-3 text-2xl font-bold">Real-time medicine exchange</h2>
-        <p className="mt-2 text-sm text-slate-200">
+          <p className="mt-2 text-sm text-emerald-50/85">
           Prioritize nearby pharmacies, approve urgent requests, and keep deliveries visible.
         </p>
       </div>
@@ -33,8 +33,8 @@ export function Sidebar() {
               to={item.to}
               className={({ isActive }) =>
                 cn(
-                  "flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-brand-ink",
-                  isActive && "bg-teal-50 text-teal-900 ring-1 ring-teal-100",
+                  "flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-brand-muted transition hover:bg-emerald-50 hover:text-brand-forest",
+                  isActive && "bg-brand-leaf/50 text-brand-forest ring-1 ring-emerald-200",
                 )
               }
             >
@@ -47,8 +47,8 @@ export function Sidebar() {
           to="/delivery/req-1025"
           className={({ isActive }) =>
             cn(
-              "flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-brand-ink",
-              isActive && "bg-teal-50 text-teal-900 ring-1 ring-teal-100",
+              "flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-brand-muted transition hover:bg-emerald-50 hover:text-brand-forest",
+              isActive && "bg-brand-leaf/50 text-brand-forest ring-1 ring-emerald-200",
             )
           }
         >

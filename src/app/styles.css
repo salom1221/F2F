@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  color: #0f172a;
+  color: #111827;
   background:
-    radial-gradient(circle at top left, rgba(153, 246, 228, 0.55), transparent 32%),
-    radial-gradient(circle at bottom right, rgba(251, 113, 133, 0.12), transparent 26%),
-    #f8fafc;
+    radial-gradient(circle at top left, rgba(167, 243, 208, 0.65), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(52, 211, 153, 0.12), transparent 28%),
+    #f0fdf4;
   font-family:
     "Manrope", "Segoe UI", sans-serif;
   line-height: 1.5;
@@ -32,11 +32,19 @@ body {
 }
 
 ::selection {
-  background: rgba(15, 118, 110, 0.18);
+  background: rgba(52, 211, 153, 0.28);
 }
 
 .app-shell {
   background-image:
-    radial-gradient(circle at top right, rgba(153, 246, 228, 0.24), transparent 18%),
-    linear-gradient(180deg, rgba(248, 250, 252, 0.9), rgba(241, 245, 249, 1));
+    radial-gradient(circle at top right, rgba(167, 243, 208, 0.32), transparent 18%),
+    linear-gradient(180deg, rgba(240, 253, 244, 0.96), rgba(236, 253, 245, 1));
+}
+
+.dark :root,
+.dark body {
+  color: #e5efe9;
+  background:
+    radial-gradient(circle at top left, rgba(52, 211, 153, 0.2), transparent 30%),
+    #062e22;
 }

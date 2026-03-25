@@ -11,17 +11,17 @@ export function NotificationList() {
       {notifications.map((notification) => (
         <button
           key={notification.id}
-          className="flex w-full items-start gap-3 rounded-[24px] border border-white/70 bg-white/85 p-4 text-left shadow-soft transition hover:-translate-y-0.5"
+          className="flex w-full items-start gap-3 rounded-[24px] border border-emerald-100 bg-white/90 p-4 text-left shadow-soft transition duration-200 hover:-translate-y-0.5 hover:border-emerald-200"
           onClick={() => markAsRead(notification.id)}
           type="button"
         >
-          <span className="rounded-2xl bg-teal-50 p-2 text-teal-700">
+          <span className="rounded-2xl bg-brand-leaf/50 p-2 text-brand-forest">
             <BellRing className="h-4 w-4" />
           </span>
           <span>
             <span className="block text-sm font-semibold text-brand-ink">{notification.title}</span>
-            <span className="mt-1 block text-sm text-slate-600">{notification.message}</span>
-            <span className="mt-2 block text-xs text-slate-500">{formatDateTime(notification.createdAt)}</span>
+            <span className="mt-1 block text-sm text-brand-muted">{notification.message}</span>
+            <span className="mt-2 block text-xs text-brand-muted">{formatDateTime(notification.createdAt)}</span>
           </span>
         </button>
       ))}

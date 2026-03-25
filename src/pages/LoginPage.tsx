@@ -23,28 +23,28 @@ export function LoginPage() {
   return (
     <PublicLayout>
       <section className="mx-auto grid min-h-[calc(100vh-160px)] max-w-7xl place-items-center px-4 py-12 sm:px-6 lg:px-8">
-        <div className="w-full max-w-md rounded-[32px] border border-white/70 bg-white/90 p-8 shadow-soft">
+        <div className="w-full max-w-md rounded-[32px] border border-emerald-100 bg-white/95 p-8 shadow-soft">
           <h1 className="text-3xl font-bold text-brand-ink">Pharmacy login</h1>
-          <p className="mt-3 text-sm text-slate-600">Securely access your F2F workspace to manage requests and stock.</p>
+          <p className="mt-3 text-sm text-brand-muted">Securely access your F2F workspace to manage requests and stock.</p>
 
           <form className="mt-8 space-y-4" onSubmit={handleSubmit}>
             <Input label="Email address" type="email" value={email} onChange={(event) => setEmail(event.target.value)} required />
             <Input label="Password" type="password" value={password} onChange={(event) => setPassword(event.target.value)} required />
             <div className="flex items-center justify-between gap-4">
               <Checkbox label="Keep me signed in" />
-              <Link className="text-sm font-medium text-teal-700" to="/about">
+              <Link className="text-sm font-medium text-brand-forest" to="/about">
                 Need help?
               </Link>
             </div>
             <Button fullWidth disabled={loading} type="submit">
               {loading ? "Signing in..." : "Sign in"}
             </Button>
-            {error ? <p className="text-sm text-rose-600">{error}</p> : null}
+            {error ? <p className="text-sm text-red-600">{error}</p> : null}
           </form>
 
-          <p className="mt-6 text-sm text-slate-500">
+          <p className="mt-6 text-sm text-brand-muted">
             New to F2F?{" "}
-            <Link className="font-semibold text-teal-700" to="/signup">
+            <Link className="font-semibold text-brand-forest" to="/signup">
               Create an account
             </Link>
           </p>

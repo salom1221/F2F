@@ -15,13 +15,13 @@ export function Input({ label, error, className, id, ...props }: InputProps) {
       <input
         id={inputId}
         className={cn(
-          "rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-brand-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-brand-teal focus:ring-4 focus:ring-teal-100",
-          error && "border-rose-300 focus:border-rose-500 focus:ring-rose-100",
+          "rounded-2xl border border-emerald-100 bg-white px-4 py-3 text-sm text-brand-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-brand-forest focus:ring-4 focus:ring-emerald-100",
+          error && "border-red-300 focus:border-red-500 focus:ring-red-100",
           className,
         )}
         {...props}
       />
-      {error ? <span className="text-xs text-rose-600">{error}</span> : null}
+      {error ? <span className="text-xs text-red-600">{error}</span> : null}
     </label>
   );
 }

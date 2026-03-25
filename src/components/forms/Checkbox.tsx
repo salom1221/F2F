@@ -12,7 +12,7 @@ export function Checkbox({ label, id, ...props }: CheckboxProps) {
       <input
         id={checkboxId}
         type="checkbox"
-        className="h-4 w-4 rounded border-slate-300 text-brand-teal focus:ring-brand-teal"
+        className="h-4 w-4 rounded border-emerald-300 text-brand-forest focus:ring-brand-accent"
         {...props}
       />
       <span>{label}</span>

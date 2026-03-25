@@ -28,7 +28,7 @@ export function DashboardPage() {
           <div className="space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-2xl font-bold text-brand-ink">Incoming and outgoing requests</h2>
-              <p className="text-sm text-slate-500">Live updates refresh on a polling interval.</p>
+              <p className="text-sm text-brand-muted">Live updates refresh on a polling interval.</p>
             </div>
             {requests.map((request) => (
               <RequestCard key={request.id} request={request} />
@@ -36,20 +36,20 @@ export function DashboardPage() {
           </div>
 
           <div className="space-y-6">
-            <section className="rounded-[28px] border border-white/70 bg-white/85 p-5 shadow-soft">
+            <section className="rounded-[28px] border border-emerald-100 bg-white/90 p-5 shadow-soft">
               <div className="flex items-center justify-between">
                 <h2 className="text-xl font-bold text-brand-ink">Nearby pharmacies</h2>
                 <StatusBadge status="verified" />
               </div>
               <div className="mt-4 space-y-3">
                 {nearbyPharmacies.map((pharmacy) => (
-                  <article key={pharmacy.id} className="rounded-2xl bg-slate-50 p-4">
+                  <article key={pharmacy.id} className="rounded-2xl bg-brand-surface p-4">
                     <div className="flex items-center justify-between gap-3">
                       <h3 className="font-semibold text-brand-ink">{pharmacy.name}</h3>
-                      <span className="text-sm text-slate-500">{pharmacy.distanceKm} km</span>
+                      <span className="text-sm text-brand-muted">{pharmacy.distanceKm} km</span>
                     </div>
-                    <p className="mt-2 text-sm text-slate-600">ETA {pharmacy.etaMinutes} mins via courier.</p>
-                    <p className="mt-3 text-sm text-slate-500">
+                    <p className="mt-2 text-sm text-brand-muted">ETA {pharmacy.etaMinutes} mins via courier.</p>
+                    <p className="mt-3 text-sm text-brand-muted">
                       Available: {pharmacy.availableMedicines.join(", ")}
                     </p>
                   </article>

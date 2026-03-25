@@ -43,13 +43,13 @@ export function InventoryPage() {
   return (
     <DashboardLayout>
       <div className="grid gap-6 xl:grid-cols-[0.9fr_1.1fr]">
-        <section className="rounded-[32px] border border-white/70 bg-white/90 p-8 shadow-soft">
+        <section className="rounded-[32px] border border-emerald-100 bg-white/95 p-8 shadow-soft">
           <h1 className="text-3xl font-bold text-brand-ink">Inventory management</h1>
-          <p className="mt-3 text-sm text-slate-600">
+          <p className="mt-3 text-sm text-brand-muted">
             Add, update, or remove items. Connect the form submit action to your inventory API when backend endpoints are ready.
           </p>
 
-          <div className="mt-6 rounded-3xl bg-teal-50 p-4 text-teal-900">
+          <div className="mt-6 rounded-3xl bg-brand-leaf/40 p-4 text-brand-forest">
             <p className="text-sm font-semibold">Low stock watch</p>
             <p className="mt-1 text-2xl font-bold">{lowStockCount} items near reorder threshold</p>
           </div>

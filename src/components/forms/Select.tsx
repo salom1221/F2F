@@ -20,7 +20,7 @@ export function Select({ label, options, className, id, ...props }: SelectProps)
       <select
         id={selectId}
         className={cn(
-          "rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-brand-ink shadow-sm outline-none transition focus:border-brand-teal focus:ring-4 focus:ring-teal-100",
+          "rounded-2xl border border-emerald-100 bg-white px-4 py-3 text-sm text-brand-ink shadow-sm outline-none transition focus:border-brand-forest focus:ring-4 focus:ring-emerald-100",
           className,
         )}
         {...props}

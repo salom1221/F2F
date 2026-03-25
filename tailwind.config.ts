@@ -2,26 +2,31 @@ import type { Config } from "tailwindcss";
 
 export default {
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
+  darkMode: "class",
   theme: {
     extend: {
       colors: {
         brand: {
-          ink: "#0f172a",
-          teal: "#0f766e",
-          mint: "#99f6e4",
-          sand: "#f8fafc",
-          coral: "#fb7185",
-          gold: "#f59e0b",
+          ink: "#111827",
+          forest: "#0B6E4F",
+          leaf: "#A7F3D0",
+          accent: "#34D399",
+          surface: "#F0FDF4",
+          panel: "#FFFFFF",
+          muted: "#6B7280",
+          success: "#15803D",
+          warning: "#A16207",
+          danger: "#B91C1C",
         },
       },
       boxShadow: {
-        soft: "0 24px 60px -30px rgba(15, 23, 42, 0.35)",
+        soft: "0 24px 60px -32px rgba(11, 110, 79, 0.28)",
       },
       borderRadius: {
         "4xl": "2rem",
       },
       backgroundImage: {
-        grid: "linear-gradient(to right, rgba(15, 23, 42, 0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(15, 23, 42, 0.06) 1px, transparent 1px)",
+        grid: "linear-gradient(to right, rgba(11, 110, 79, 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(11, 110, 79, 0.08) 1px, transparent 1px)",
       },
     },
   },

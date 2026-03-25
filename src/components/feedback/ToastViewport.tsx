@@ -13,10 +13,10 @@ export function ToastViewport() {
       {notifications.filter((notification) => !notification.read).map((notification) => (
         <div
           key={notification.id}
-          className="pointer-events-auto rounded-3xl border border-white/60 bg-brand-ink px-4 py-4 text-white shadow-soft"
+          className="pointer-events-auto rounded-3xl border border-emerald-700/20 bg-brand-forest px-4 py-4 text-white shadow-soft"
         >
           <div className="flex items-start gap-3">
-            <BellRing className="mt-0.5 h-4 w-4 text-brand-mint" />
+            <BellRing className="mt-0.5 h-4 w-4 text-brand-leaf" />
             <div>
               <p className="text-sm font-semibold">{notification.title}</p>
               <p className="mt-1 text-sm text-slate-200">{notification.message}</p>

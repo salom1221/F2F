@@ -19,14 +19,18 @@ export function formatCurrency(value: number) {
 
 export function getStatusTone(status: string) {
   const map: Record<string, string> = {
-    pending: "bg-amber-100 text-amber-800",
-    accepted: "bg-teal-100 text-teal-800",
-    declined: "bg-rose-100 text-rose-800",
-    in_transit: "bg-sky-100 text-sky-800",
-    delivered: "bg-emerald-100 text-emerald-800",
+    pending: "bg-lime-100 text-lime-800",
+    accepted: "bg-emerald-100 text-emerald-800",
+    declined: "bg-red-100 text-red-700",
+    in_transit: "bg-green-100 text-green-800",
+    delivered: "bg-emerald-200 text-emerald-900",
     verified: "bg-emerald-100 text-emerald-800",
-    pending_review: "bg-amber-100 text-amber-800",
-    needs_review: "bg-rose-100 text-rose-800",
+    pending_review: "bg-lime-100 text-lime-800",
+    needs_review: "bg-red-100 text-red-700",
+    awaiting_pickup: "bg-lime-100 text-lime-800",
+    picked_up: "bg-green-100 text-green-800",
+    en_route: "bg-green-200 text-green-900",
+    arrived: "bg-emerald-200 text-emerald-900",
   };
 
   return map[status] ?? "bg-slate-100 text-slate-700";

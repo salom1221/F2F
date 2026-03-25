@@ -26,9 +26,9 @@ export function AnalyticsPage() {
             <StatCard label="Stock risks" value={`${analytics.stockRiskItems}`} hint="Items likely to hit reorder threshold soon." />
           </section>
 
-          <section className="rounded-[32px] border border-white/70 bg-white/90 p-8 shadow-soft">
+          <section className="rounded-[32px] border border-emerald-100 bg-white/95 p-8 shadow-soft">
             <h1 className="text-3xl font-bold text-brand-ink">Demand patterns and stock trends</h1>
-            <p className="mt-3 text-sm text-slate-600">
+            <p className="mt-3 text-sm text-brand-muted">
               Replace the mock analytics source with your reporting endpoint or warehouse query for production reporting.
             </p>
             <div className="mt-8">
